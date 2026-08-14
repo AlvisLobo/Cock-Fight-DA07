@@ -218,6 +218,10 @@
   .contact-label{font-family:'Space Mono', monospace; font-size:11px; letter-spacing:0.1em; color:var(--rust); text-transform:uppercase; margin-bottom:10px;}
   .contact-name{font-family:'Fraunces', serif; font-style:italic; font-weight:500; font-size:20px; color:var(--ink); margin-bottom:8px;}
   .contact-line{font-family:'Space Mono', monospace; font-size:13px; color:var(--text-soft); letter-spacing:0.03em; margin-top:4px;}
+  .contact-wa-label{font-family:'Space Mono', monospace; font-size:13px; color:var(--text-soft); letter-spacing:0.03em; margin-top:10px;}
+  .contact-wa-list{list-style:none; margin:6px 0 0; padding:0;}
+  .contact-wa-list li{font-family:'Space Mono', monospace; font-size:13px; color:var(--text-soft); letter-spacing:0.03em; margin-top:5px; padding-left:16px; position:relative;}
+  .contact-wa-list li::before{content:"—"; position:absolute; left:0; color:var(--gold);}
 
   footer{
     text-align:center; padding:70px 28px 90px;
@@ -317,8 +321,11 @@
           <div class="contact-label">For purchase information contact :</div>
           <div class="contact-name">Rajan Lewis</div>
           <div class="contact-line">Email : rajanlewis@gmail.com</div>
-          <div class="contact-line">WhatsApp : 971 52 833 4470</div>
-          <div class="contact-line">91 9740537785</div>
+          <div class="contact-wa-label">WhatsApp :</div>
+          <ul class="contact-wa-list">
+            <li>971 52 833 4470</li>
+            <li>91 9740537785</li>
+          </ul>
         </div>
       </div>
     </div>
